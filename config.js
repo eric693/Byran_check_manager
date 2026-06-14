@@ -2,10 +2,10 @@
 
 const API_CONFIG = {
   // 正式環境的 API URL
-  apiUrl: "https://script.google.com/macros/s/AKfycbyaaWuDcylPEDfu41_Kz0_D-IdcSxbRXhUgHCRVOBR9vgNxRI6Nu5vUT6gZG21i6nRzcA/exec",
+  apiUrl: "https://script.google.com/macros/s/AKfycbxcGfEIs0vmLs3nBWEcgcRy2f06DwmDP0BMOT-Gz8WaRIbNA8f0t52dVYNpw_7pPTkTeg/exec",
   
   // 新增回呼網址
-  redirectUrl: "https://eric693.github.io/JiaChun_check_manager/"
+  redirectUrl: "https://eric693.github.io/Byran_check_manager/"
   // 你也可以在這裡加入其他設定，例如：
   // timeout: 5000,
   // version: 'v4.6.0'
